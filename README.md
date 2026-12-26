@@ -1,12 +1,14 @@
-<img align="right" width="360" src="assets/ascii-portrait.gif" alt="ASCII portrait of Abdullah Javed rotating 360 degrees">
+<p align="center">
+  <img width="420" src="assets/ascii-portrait.gif" alt="ASCII portrait of Abdullah Javed rotating 360 degrees">
+</p>
 
-# Abdullah Javed
+<h1 align="center">Abdullah Javed</h1>
 
-<img src="assets/typing.svg" alt="I ship AI products end to end" width="560">
+<p align="center">
+  <img src="assets/typing.svg" alt="I ship AI products end to end" width="620">
+</p>
 
-i enjoy building things :)
-
-<br clear="right">
+<p align="center">i enjoy building things :)</p>
 
 ## Road to technical founder
 
