@@ -13,10 +13,3 @@
 ## Road to technical founder
 
 <img src="assets/roadmap.svg" alt="engineer to founder progress: about 60% of the way" width="720">
-
-- [x] **Foundations:** Computer Science at the University of Verona. Compilers, operating systems, parallel computing.
-- [x] **Production AI:** shipping LLM systems for real clients, from data pipeline to UI.
-- [x] **End-to-end ownership:** scoping, architecture, code, review, deploy.
-- [ ] **Launch my own product**
-- [ ] **First paying customers**
-- [ ] **Build the team**
