@@ -4,11 +4,7 @@
 
 <img src="assets/typing.svg" alt="I ship AI products end to end" width="560">
 
-Software engineer building **AI products from first commit to production**: LLM pipelines, the APIs around them and the interfaces people actually use.
-
-I like problems where the hard part is the domain. Most of my recent work turns dense, rule-heavy documents into structured, testable systems.
-
-Next step: **technical founder**.
+i enjoy building things :)
 
 <br clear="right">
 
