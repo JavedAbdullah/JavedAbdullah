@@ -1,5 +1,8 @@
 <p align="center">
-  <img width="420" src="assets/ascii-portrait.gif" alt="ASCII portrait of Abdullah Javed rotating 360 degrees">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ascii-dark.gif">
+    <img src="assets/ascii-light.gif" width="520" alt="ASCII portrait of Abdullah Javed flipping 360 degrees">
+  </picture>
 </p>
 
 <h1 align="center">Abdullah Javed</h1>
@@ -9,6 +12,18 @@
 </p>
 
 <p align="center">i enjoy building things :)</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/javedabdullah"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
+<pre>
+abdullah@dev:~$ whoami
+→ Abdullah Javed · AI Forward Deployed Engineer
+
+abdullah@dev:~$ cat ./next.md
+→ Incoming Founder in Residence
+</pre>
 
 ## Road to technical founder
 
