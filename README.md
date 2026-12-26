@@ -5,7 +5,7 @@
 <h1 align="center">Abdullah Javed</h1>
 
 <p align="center">
-  <img src="assets/typing.svg" alt="I ship AI products end to end" width="620">
+  <img src="assets/typing.svg?v=2" alt="I ship AI products end to end" width="620">
 </p>
 
 <p align="center">i enjoy building things :)</p>
