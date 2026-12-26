@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/ascii-dark.gif">
-    <img src="assets/ascii-light.gif" width="520" alt="ASCII portrait of Abdullah Javed flipping 360 degrees">
+    <img src="assets/ascii-light.gif" width="400" alt="ASCII portrait of Abdullah Javed flipping 360 degrees">
   </picture>
 </p>
 
@@ -19,10 +19,10 @@
 
 <pre>
 abdullah@dev:~$ whoami
-→ Abdullah Javed · AI Forward Deployed Engineer
+→ Abdullah Javed · AI Forward Deployed Engineer @ <a href="https://www.visumlabs.com">Visum Labs</a>
 
 abdullah@dev:~$ cat ./next.md
-→ Incoming Founder in Residence
+→ Incoming Founder in Residence @ <a href="https://www.vento.ventures">Reef by Vento</a>
 </pre>
 
 ## Road to technical founder
